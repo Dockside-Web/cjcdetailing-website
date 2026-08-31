@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterModule } from '@angular/router';
+import { contactInfo } from '../../data/info';
 
 @Component({
     selector: 'app-footer',
@@ -12,4 +13,6 @@ import { RouterModule } from '@angular/router';
 })
 export class FooterComponent {
     currentYear = new Date().getFullYear();
+
+    contactInfo = contactInfo;
 }

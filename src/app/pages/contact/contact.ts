@@ -10,6 +10,8 @@ import {
   import { RouterModule } from '@angular/router';
   import { FormsModule, ReactiveFormsModule, FormBuilder, FormGroup, Validators } from '@angular/forms';
   import { LucideIconsModule } from '../../lucide.module';
+
+  import { contactInfo } from '../../data/info';
   
   declare global {
     interface Window {
@@ -36,6 +38,8 @@ import {
     styleUrls: ['./contact.css'],
   })
   export class ContactComponent implements OnInit, OnDestroy {
+    contactInfo = contactInfo;
+
     contactForm: FormGroup;
   
     private turnstileVerified = false;

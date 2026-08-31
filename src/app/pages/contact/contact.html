@@ -101,8 +101,9 @@
                             </svg>
                             <div class="contact-details">
                                 <h3>Phone</h3>
-                                <a href="tel:+14438827556" class="contact-value">
-                                    <span>(443) 882-7556</span>    </a>
+                                <a href="{{contactInfo.phoneHref}}" class="contact-value">
+                                    <span>{{contactInfo.phone}}</span>
+                                </a>
                             </div>
                         </div>
 
@@ -114,8 +115,9 @@
                             </svg>
                             <div class="contact-details">
                                 <h3>Email</h3>
-                                <a href="mailto:cjcdetailingllc@gmail.com" class="contact-value">
-                                    <span>cjcdetailingllc@gmail.com</span>    </a>
+                                <a [href]="'mailto:' + contactInfo.email" class="contact-value">
+                                    <span>{{contactInfo.email}}</span>
+                                </a>
                             </div>
                         </div>
 
