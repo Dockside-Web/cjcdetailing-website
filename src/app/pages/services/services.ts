@@ -27,7 +27,7 @@ export class ServicesComponent {
       title: 'A Service | Great Maintenance Package',
       description: 'Our maintenance detail is designed to keep your vehicle looking its best between full detailing services. This package includes all the essentials to maintain your vehicle\'s appearance.',
       image: 'https://images.unsplash.com/photo-1681113376967-1fcd00cf78ee?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      price: 'Starting at $120',
+      price: 'Starting at $140',
       buttonText: 'Book Now',
       features: [
         'Hand wash & dry',
@@ -45,15 +45,15 @@ export class ServicesComponent {
       title: 'B Service | Full Exterior & Minor Interior',
       description: 'Our signature full detail service provides comprehensive cleaning and protection for both the interior and exterior of your vehicle, restoring its showroom appearance.',
       image: 'https://images.unsplash.com/photo-1694678505374-817757bcae89?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      price: 'Starting at $299',
+      price: 'Starting at $345',
       buttonText: 'Book Now',
       features: [
         'Paint decontamination',
-        'Machine polish',
+        'Exhaust tips cleaning',
         'Paint sealant application',
         'Deep interior cleaning',
         'Leather conditioning',
-        'Engine bay cleaning'
+        'Wheel & wheel wells'
       ],
       reverse: false
     },
@@ -63,7 +63,7 @@ export class ServicesComponent {
       title: 'C Service | Full Exterior & Full Interior',
       description: 'This comprehensive, nose-to-tail package provides total vehicle rejuvenation, combining intensive exterior paint restoration and protection with a complete interior deep-clean and conditioning.',
       image: 'https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      price: 'Starting at $425',
+      price: 'Starting at $485',
       buttonText: 'Book Now',
       features: [
         'Complete wash and dry of vehicle',
@@ -71,6 +71,7 @@ export class ServicesComponent {
         'Iron removal',
         'Clay bar treatment',
         'Deep clean & condition all leather',
+        'Paint correction & protection',
       ],
       reverse: true
     },
@@ -95,7 +96,7 @@ export class ServicesComponent {
   otherServices: OtherService[] = [
     {
       title: 'Full Exterior Only',
-      price: 'Starting at $220',
+      price: 'Starting at $250',
       details: [
         'Thorough wash and dry of vehicle',
         'Bug, tar, and sap removal',
@@ -109,7 +110,7 @@ export class ServicesComponent {
     },
     {
       title: 'Full Interior Only',
-      price: 'Starting at $220.00',
+      price: 'Starting at $250.00',
       details: [
         'Complete interior vacuum',
         'Shampoo and steam clean',
@@ -119,6 +120,14 @@ export class ServicesComponent {
         'Windows and mirrors',
         'Interior dressing',
         'Fabric guard'
+      ]
+    },
+    {
+      title: 'Decal Removal',
+      price: '$100.00/hour (Determined by vehicle size and decal coverage)',
+      details: [
+        'Designed for commercial/fleet/work vehicles',
+        'Safe removal of decals and graphics without damaging paint',
       ]
     },
     {
@@ -154,6 +163,14 @@ export class ServicesComponent {
       details: [
         'Restores foggy or oxidized headlights',
         'Improves clarity and nighttime visibility'
+      ]
+    },
+    {
+      title: 'Ozone Treatment',
+      price: '$75.00',
+      details: [
+        'Interior odor neutralization treatment',
+        'Eliminates persistent odors throughout the cabin and ventilation system'
       ]
     }
   ];

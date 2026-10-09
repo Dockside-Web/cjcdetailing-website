@@ -74,4 +74,37 @@ export class HomeComponent {
             initials: 'MS'
         }
     ];
+
+    benefits = [
+        {
+            icon: '🛡️',
+            title: 'Protects Your Investment',
+            description: 'Keeps your paint, interior surfaces, and overall condition in great shape.'
+        },
+        {
+            icon: '✨',
+            title: 'Like-New Look & Feel',
+            description: 'Lifts away dirt, grime, stains, and contaminants to bring back the shine.'
+        },
+        {
+            icon: '☀️',
+            title: 'Prevents Premature Wear',
+            description: 'Shields surfaces from UV exposure, road contaminants, and everyday wear and tear.'
+        },
+        {
+            icon: '💰',
+            title: 'Maintains Resale Value',
+            description: 'A well-kept vehicle makes a stronger impression on buyers and holds its value better.'
+        },
+        {
+            icon: '🧼',
+            title: 'A Cleaner, Fresher Interior',
+            description: 'Removes dust, debris, and buildup from the surfaces you touch most.'
+        },
+        {
+            icon: '🏁',
+            title: 'Pride of Ownership',
+            description: 'Nothing beats climbing into a freshly detailed vehicle.'
+        }
+    ];
 }
