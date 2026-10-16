@@ -17,18 +17,21 @@ export class HomeComponent {
     services = [
         {
             image: 'assets/images/jeep-full.jpg',
+            alt: 'Freshly detailed dark gray Jeep Wrangler outside the CJC Detailing shop',
             title: 'Great Maintenance Package',
             description: 'Regular care to keep your vehicle looking its best with exterior wash, wax, and interior cleaning.',
             features: ['Hand wash & dry', 'Tire & wheel cleaning', 'Interior vacuum & wipe down']
         },
         {
             image: 'assets/images/ferrari-inside.jpg',
+            alt: 'Spotless red leather interior of a detailed Corvette',
             title: 'Full Interior/Exterior Detail',
             description: 'Complete transformation with deep cleaning, paint correction, and premium protection.',
             features: ['Paint decontamination', 'Machine polish & paint correction', 'Deep interior cleaning']
         },
         {
             image: 'https://images.unsplash.com/photo-1610647929723-a8922852cd44?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+            alt: '', // stock photo, decorative
             title: 'XPEL Tinting & Protection',
             description: 'Professional window tinting and paint protection film installation.',
             features: ['Premium ceramic tint', 'Paint protection film', 'Ceramic coating application']

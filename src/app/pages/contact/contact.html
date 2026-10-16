@@ -6,7 +6,7 @@
             <div class="hero-text">
                 <h1>Get In <span class="accent-text">Touch</span></h1>
                 <p>Have questions or ready to schedule your appointment? Contact us today and experience the CJC
-                    Detailing difference.</p>
+                    Detailing difference, proudly serving Forest Hill and all of Harford County, MD.</p>
             </div>
         </div>
     </section>
@@ -18,19 +18,24 @@
                 <div class="contact-form-container">
                     <div class="contact-form-card">
                         <h2>Send Us a Message</h2>
+                        <p class="form-required-note">All fields marked <span aria-hidden="true"
+                                class="required-asterisk">*</span><span class="visually-hidden">with an
+                                asterisk</span> are required.</p>
                         <form name="contact" [formGroup]="contactForm" (ngSubmit)="onSubmit($event)" action="https://usebasin.com/f/24c28e07359e" method="POST" enctype="multipart/form-data">
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="firstName">
                                         First Name <span aria-hidden="true" class="required-asterisk">*</span>
                                     </label>
-                                    <input type="text" id="firstName" name="firstName" formControlName="firstName" class="form-input">
+                                    <input type="text" id="firstName" name="firstName" formControlName="firstName"
+                                        class="form-input" autocomplete="given-name" required>
                                 </div>
                                 <div class="form-group">
                                     <label for="lastName">
                                         Last Name <span aria-hidden="true" class="required-asterisk">*</span>
                                     </label>
-                                    <input type="text" id="lastName" name="lastName" formControlName="lastName" class="form-input">
+                                    <input type="text" id="lastName" name="lastName" formControlName="lastName"
+                                        class="form-input" autocomplete="family-name" required>
                                 </div>
                             </div>
 
@@ -40,14 +45,14 @@
                                         Email <span aria-hidden="true" class="required-asterisk">*</span>
                                     </label>
                                     <input type="email" id="email" name="email" formControlName="email"
-                                        class="form-input" autocomplete="email">
+                                        class="form-input" autocomplete="email" required>
                                 </div>
                                 <div class="form-group">
                                     <label for="phone">
                                         Phone Number <span aria-hidden="true" class="required-asterisk">*</span>
                                     </label>
                                     <input type="tel" id="phone" name="phone" formControlName="phone" class="form-input"
-                                        autocomplete="tel">
+                                        autocomplete="tel" required>
                                 </div>
                             </div>
 
@@ -55,12 +60,13 @@
                                 <label for="service">
                                     Service Interested In <span aria-hidden="true" class="required-asterisk">*</span>
                                 </label>
-                                <select id="service" name="service" formControlName="service" class="form-select">
+                                <select id="service" name="service" formControlName="service" class="form-select"
+                                    required>
                                     <option value="">Select a service</option>
-                                    <option value="Maintenance Detail">Maintenance Detail</option>
-                                    <option value="Full Exterior/Interior">Full Interior/Exterior Detail</option>
-                                    <option value="XPEL Tinting and Protection">XPEL Tinting & Protection</option>
-                                    <option value="Customization">Customizations</option>
+                                    <option value="A Service - Great Maintenance Package">A Service: Great Maintenance Package</option>
+                                    <option value="B Service - Full Exterior & Minor Interior">B Service: Full Exterior &amp; Minor Interior</option>
+                                    <option value="C Service - Full Exterior & Full Interior">C Service: Full Exterior &amp; Full Interior</option>
+                                    <option value="XPEL Window Tinting">XPEL Window Tinting</option>
                                     <option value="Other">Other</option>
                                 </select>
                             </div>
@@ -71,20 +77,25 @@
                                 </label>
                                 <textarea id="message" name="message" formControlName="message" rows="5"
                                     placeholder="Tell us about your vehicle and what you're looking for..."
-                                    class="form-textarea"></textarea>
+                                    class="form-textarea" required></textarea>
                             </div>
 
                             <div class="cf-turnstile" data-sitekey="0x4AAAAAADBYvtAbx5FgA50a" data-callback="turnstileFinished" data-theme="light">
                             </div>
 
-                            <button type="submit" class="submit-button" [disabled]="!isFormValid">
+                            <button type="submit" class="submit-button" [disabled]="!isFormValid"
+                                [attr.aria-describedby]="isFormValid ? null : 'submit-hint'">
                                 Send Message
                                 <svg class="send-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                    stroke="currentColor" stroke-width="2">
+                                    stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                                     <path d="m22 2-7 20-4-9-9-4Z" />
                                     <path d="M22 2 11 13" />
                                 </svg>
                             </button>
+                            @if (!isFormValid) {
+                            <p id="submit-hint" class="submit-hint">Fill in every field and complete the verification
+                                check to send your message.</p>
+                            }
                         </form>
                     </div>
                 </div>
@@ -95,7 +106,7 @@
                     <div class="contact-items">
                         <div class="contact-item">
                             <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
+                                stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                                 <path
                                     d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                             </svg>
@@ -109,7 +120,7 @@
 
                         <div class="contact-item">
                             <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
+                                stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                                 <polyline points="22,6 12,13 2,6" />
                             </svg>
@@ -123,22 +134,26 @@
 
                         <div class="contact-item">
                             <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
+                                stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                                 <circle cx="12" cy="10" r="3" />
                             </svg>
                             <div class="contact-details">
                                 <h3>Location</h3>
-                                <a href="https://maps.app.goo.gl/JRP6fdEy2eFBca1a6" target="_blank" class="contact-value">
+                                <a href="https://maps.app.goo.gl/JRP6fdEy2eFBca1a6" target="_blank" rel="noopener"
+                                    class="contact-value">
                                     <span class="address">125 Industry Ln <br />
                                         Forest Hill, MD 21050
-                                    </span>    </a>
+                                    </span>
+                                    <span class="visually-hidden"> (opens Google Maps in a new tab)</span>
+                                </a>
+                                <p class="contact-note">Serving all of Harford County, MD</p>
                             </div>
                         </div>
 
                         <div class="contact-item">
                             <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
+                                stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                                 <circle cx="12" cy="12" r="10" />
                                 <polyline points="12,6 12,12 16,14" />
                             </svg>
@@ -162,12 +177,13 @@
         <div class="container">
             <div class="section-header">
                 <h2>Find Us</h2>
-                <p>We're conveniently located in Forest Hill, MD with access to all the major roadways.</p>
+                <p>We're conveniently located in Forest Hill, MD, with easy access from anywhere in Harford County.</p>
             </div>
             <div class="map-content">
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2589.9730380979754!2d-76.37479665372797!3d39.57696319402035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c7df9cc85d2bbb%3A0xedc526f8b54078e3!2sCJC%20Detailing%20LLC!5e1!3m2!1sen!2sus!4v1754949388770!5m2!1sen!2sus"
-                    width="800" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                    title="Google Map showing CJC Detailing at 125 Industry Ln, Forest Hill, MD"
+                    width="800" height="400" allowfullscreen="" loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
             </div>
@@ -179,12 +195,13 @@
         <div class="container">
             <div class="cta-content">
                 <h2>Ready for the CJC Detailing Experience?</h2>
-                <p>Schedule your appointment today and see why we're Detroit's premier auto detailing service.</p>
+                <p>Schedule your appointment today and see why we're the premier auto detailing service in Harford
+                    County, MD.</p>
                 <div class="cta-buttons">
                     <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" class="cta-button"
-                        target="_blank">
-                        <lucide-icon name="calendar-days" class="calendar-icon"></lucide-icon>
-                        <strong>Schedule Now</strong>
+                        target="_blank" rel="noopener">
+                        <lucide-icon name="calendar-days" class="calendar-icon" aria-hidden="true"></lucide-icon>
+                        <strong>Schedule Now</strong><span class="visually-hidden"> (opens in a new tab)</span>
                     </a>
                 </div>
             </div>

@@ -11,5 +11,5 @@ import { contactInfo } from '../../../data/info';
 })
 export class TermsOfServicePage {
   contactInfo = contactInfo;
-  lastUpdatedDate = 'August 31, 2026';
+  lastUpdatedDate = 'October 16, 2026';
 }

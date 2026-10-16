@@ -9,40 +9,45 @@
             </a>
 
             <!-- Desktop Navigation -->
-            <nav class="desktop-nav">
-                <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link">
+            <nav class="desktop-nav" aria-label="Main">
+                <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link"
+                    ariaCurrentWhenActive="page">
                     Home
                 </a>
-                <a routerLink="/services" routerLinkActive="active" class="nav-link">
+                <a routerLink="/services" routerLinkActive="active" class="nav-link" ariaCurrentWhenActive="page">
                     Services
                 </a>
-                <a routerLink="/about" routerLinkActive="active" class="nav-link">
+                <a routerLink="/about" routerLinkActive="active" class="nav-link" ariaCurrentWhenActive="page">
                     About
                 </a>
-                <a routerLink="/contact" routerLinkActive="active" class="nav-link">
+                <a routerLink="/contact" routerLinkActive="active" class="nav-link" ariaCurrentWhenActive="page">
                     Contact
                 </a>
-                <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/bjx42drdkHkTQ0DaMIuU" class="nav-link" target="_blank">
-                    Gift Cards
+                <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/bjx42drdkHkTQ0DaMIuU" class="nav-link"
+                    target="_blank" rel="noopener">
+                    Gift Cards<span class="visually-hidden"> (opens in a new tab)</span>
                 </a>
                 <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" class="schedule-button"
-                    target="_blank">
-                    Schedule Now
+                    target="_blank" rel="noopener">
+                    Schedule Now<span class="visually-hidden"> (opens in a new tab)</span>
                 </a>
             </nav>
 
             <!-- Mobile Menu Button -->
-            <button class="mobile-menu-button" (click)="toggleMenu()"
-                [attr.aria-label]="isMenuOpen ? 'Close menu' : 'Open menu'">
+            <button type="button" class="mobile-menu-button" (click)="toggleMenu()"
+                [attr.aria-label]="isMenuOpen ? 'Close menu' : 'Open menu'" [attr.aria-expanded]="isMenuOpen"
+                aria-controls="mobile-menu">
                 @if (!isMenuOpen) {
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true" focusable="false">
                     <line x1="4" x2="20" y1="6" y2="6" />
                     <line x1="4" x2="20" y1="12" y2="12" />
                     <line x1="4" x2="20" y1="18" y2="18" />
                 </svg>
                 }
                 @if (isMenuOpen) {
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true" focusable="false">
                     <path d="m18 6-12 12" />
                     <path d="m6 6 12 12" />
                 </svg>
@@ -53,24 +58,32 @@
 
     <!-- Mobile Menu -->
     @if (isMenuOpen) {
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu">
         <div class="container">
-            <nav class="mobile-nav">
+            <nav class="mobile-nav" aria-label="Main">
                 <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"
-                    class="mobile-nav-link" (click)="closeMenu()">
+                    class="mobile-nav-link" ariaCurrentWhenActive="page" (click)="closeMenu()">
                     Home
                 </a>
-                <a routerLink="/services" routerLinkActive="active" class="mobile-nav-link" (click)="closeMenu()">
+                <a routerLink="/services" routerLinkActive="active" class="mobile-nav-link"
+                    ariaCurrentWhenActive="page" (click)="closeMenu()">
                     Services
                 </a>
-                <a routerLink="/about" routerLinkActive="active" class="mobile-nav-link" (click)="closeMenu()">
+                <a routerLink="/about" routerLinkActive="active" class="mobile-nav-link" ariaCurrentWhenActive="page"
+                    (click)="closeMenu()">
                     About
                 </a>
-                <a routerLink="/contact" routerLinkActive="active" class="mobile-nav-link" (click)="closeMenu()">
+                <a routerLink="/contact" routerLinkActive="active" class="mobile-nav-link"
+                    ariaCurrentWhenActive="page" (click)="closeMenu()">
                     Contact
                 </a>
-                <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" target="_blank" class="mobile-schedule-button" (click)="closeMenu()">
-                    Schedule Now
+                <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/bjx42drdkHkTQ0DaMIuU"
+                    class="mobile-nav-link" target="_blank" rel="noopener" (click)="closeMenu()">
+                    Gift Cards<span class="visually-hidden"> (opens in a new tab)</span>
+                </a>
+                <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" target="_blank" rel="noopener"
+                    class="mobile-schedule-button" (click)="closeMenu()">
+                    Schedule Now<span class="visually-hidden"> (opens in a new tab)</span>
                 </a>
             </nav>
         </div>

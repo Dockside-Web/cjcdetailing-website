@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://cjcdetailing.com/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cjcdetailing.com/services</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cjcdetailing.com/about</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cjcdetailing.com/contact</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cjcdetailing.com/legal/privacy-policy</loc>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://cjcdetailing.com/legal/terms-of-service</loc>
+    <priority>0.2</priority>
+  </url>
+</urlset>

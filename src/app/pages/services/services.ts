@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { LucideIconsModule } from '../../lucide.module';
 
+const DETAIL_BOOKING_URL = 'https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/3P2cGG0UIKx7PuUyHF3E';
+const TINT_BOOKING_URL = 'https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/eYBWumnLJdJ31Udnrw6r';
 
 interface OtherService {
   title: string;
@@ -13,8 +14,7 @@ interface OtherService {
   selector: 'app-services',
   standalone: true,
   imports: [
-    RouterModule,
-    LucideIconsModule
+    RouterModule
   ],
   templateUrl: './services.html',
   styleUrls: ['./services.css']
@@ -25,6 +25,8 @@ export class ServicesComponent {
       id: 'A',
       category: 'Maintenance',
       title: 'A Service | Great Maintenance Package',
+      alt: '', // stock photo, decorative
+      bookingUrl: DETAIL_BOOKING_URL,
       description: 'Our maintenance detail is designed to keep your vehicle looking its best between full detailing services. This package includes all the essentials to maintain your vehicle\'s appearance.',
       image: 'https://images.unsplash.com/photo-1681113376967-1fcd00cf78ee?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       price: 'Starting at $140',
@@ -43,6 +45,8 @@ export class ServicesComponent {
       id: 'B',
       category: 'Complete Package',
       title: 'B Service | Full Exterior & Minor Interior',
+      alt: '', // stock photo, decorative
+      bookingUrl: DETAIL_BOOKING_URL,
       description: 'Our signature full detail service provides comprehensive cleaning and protection for both the interior and exterior of your vehicle, restoring its showroom appearance.',
       image: 'https://images.unsplash.com/photo-1694678505374-817757bcae89?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       price: 'Starting at $345',
@@ -61,6 +65,8 @@ export class ServicesComponent {
       id: 'C',
       category: 'Complete Package',
       title: 'C Service | Full Exterior & Full Interior',
+      alt: '', // stock photo, decorative
+      bookingUrl: DETAIL_BOOKING_URL,
       description: 'This comprehensive, nose-to-tail package provides total vehicle rejuvenation, combining intensive exterior paint restoration and protection with a complete interior deep-clean and conditioning.',
       image: 'https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       price: 'Starting at $485',
@@ -79,6 +85,8 @@ export class ServicesComponent {
       id: 'window-tinting',
       category: 'Premium Protection',
       title: 'XPEL Window Tinting',
+      alt: '', // stock photo, decorative
+      bookingUrl: TINT_BOOKING_URL,
       description: 'Choose from our selection of high-performance XPEL window tinting films, including the ultimate XR Plus, the popular mid-tier XR, and the economical CS. All professionally installed on any or all windows.',
       image: 'https://images.unsplash.com/photo-1610647929723-a8922852cd44?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
       price: 'Starting at $200',
@@ -110,7 +118,7 @@ export class ServicesComponent {
     },
     {
       title: 'Full Interior Only',
-      price: 'Starting at $250.00',
+      price: 'Starting at $250',
       details: [
         'Complete interior vacuum',
         'Shampoo and steam clean',
@@ -124,7 +132,7 @@ export class ServicesComponent {
     },
     {
       title: 'Decal Removal',
-      price: '$100.00/hour (Determined by vehicle size and decal coverage)',
+      price: '$100/hour (determined by vehicle size and decal coverage)',
       details: [
         'Designed for commercial/fleet/work vehicles',
         'Safe removal of decals and graphics without damaging paint',
@@ -132,7 +140,7 @@ export class ServicesComponent {
     },
     {
       title: 'Premium Exterior Wash',
-      price: 'Starting at $40.00',
+      price: 'Starting at $40',
       details: [
         'Premium hand wash',
         'Wheel + tire cleaning',
@@ -159,7 +167,7 @@ export class ServicesComponent {
     },
     {
       title: 'Headlight Restoration',
-      price: '$100.00 ($50.00 per lens)',
+      price: '$100 ($50 per lens)',
       details: [
         'Restores foggy or oxidized headlights',
         'Improves clarity and nighttime visibility'
@@ -167,7 +175,7 @@ export class ServicesComponent {
     },
     {
       title: 'Ozone Treatment',
-      price: '$75.00',
+      price: '$75',
       details: [
         'Interior odor neutralization treatment',
         'Eliminates persistent odors throughout the cabin and ventilation system'
@@ -189,17 +197,4 @@ export class ServicesComponent {
       answer: 'Wax provides temporary protection (2-3 months) and a glossy finish. Ceramic coatings offer longer-lasting protection (2-5 years), superior hardness, and enhanced hydrophobic properties that make maintenance easier.'
     }
   ];
-
-  onBookService(serviceId: string): void {
-    // Navigate to contact page or handle booking logic
-    console.log('Booking service:', serviceId);
-    // Example: this.router.navigate(['/contact']);
-
-    if (serviceId == "A" || serviceId == "B" || serviceId == "C") {
-      window.open('https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/3P2cGG0UIKx7PuUyHF3E', '_blank', 'noopener,noreferrer');
-    }
-    else if (serviceId == "window-tinting") {
-      window.open('https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt/eYBWumnLJdJ31Udnrw6r', '_blank', 'noopener,noreferrer');
-    }
-  }
 }

@@ -36,6 +36,17 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Deployment (Cloudflare Pages)
+
+The site is hosted on Cloudflare Pages as a fully static site. Every route is prerendered to HTML at build time (see `src/app/app.routes.server.ts`), so no server is needed.
+
+Cloudflare Pages build settings:
+
+- **Build command:** `npm run build`
+- **Build output directory:** `dist/cjcdetailing-website/browser`
+
+When adding a new page, also add its URL to `public/sitemap.xml`.
+
 ## Running unit tests
 
 To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:

@@ -2,7 +2,7 @@
     position: sticky;
     top: 0;
     z-index: 50;
-    background-color: #1f2937;
+    background-color: var(--gray-800);
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }
 
@@ -33,7 +33,7 @@
 }
 
 .brand-accent {
-    color: #3b82f6;
+    color: var(--accent);
 }
 
 /* Desktop Navigation */
@@ -57,16 +57,16 @@
 }
 
 .nav-link:hover {
-    color: #3b82f6;
+    color: var(--accent);
 }
 
 .nav-link.active {
-    color: #3b82f6;
+    color: var(--accent);
     font-weight: 500;
 }
 
 .schedule-button {
-    background-color: #2563eb;
+    background-color: var(--blue-600);
     color: white;
     padding: 0.5rem 1rem;
     border-radius: 9999px;
@@ -78,11 +78,7 @@
 }
 
 .schedule-button:hover {
-    background-color: #1d4ed8;
-}
-
-.calendar-icon {
-    margin-right: 0.5rem;
+    background-color: var(--blue-700);
 }
 
 /* Mobile Menu Button */
@@ -97,7 +93,7 @@
 }
 
 .mobile-menu-button:hover {
-    color: #3b82f6;
+    color: var(--accent);
 }
 
 @media (min-width: 768px) {
@@ -109,8 +105,9 @@
 /* Mobile Menu */
 .mobile-menu {
     display: block;
-    background-color: #374151;
+    background-color: var(--gray-700);
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    animation: slideDown 0.2s ease-out;
 }
 
 @media (min-width: 768px) {
@@ -134,16 +131,16 @@
 }
 
 .mobile-nav-link:hover {
-    color: #3b82f6;
+    color: var(--accent-light);
 }
 
 .mobile-nav-link.active {
-    color: #3b82f6;
+    color: var(--accent-light);
     font-weight: 500;
 }
 
 .mobile-schedule-button {
-    background-color: #2563eb;
+    background-color: var(--blue-600);
     color: white;
     padding: 0.5rem 1rem;
     border-radius: 9999px;
@@ -156,7 +153,7 @@
 }
 
 .mobile-schedule-button:hover {
-    background-color: #1d4ed8;
+    background-color: var(--blue-700);
 }
 
 /* Responsive adjustments */
@@ -168,21 +165,6 @@
     .brand-text {
         font-size: 1.25rem;
     }
-}
-
-/* Focus styles for accessibility */
-.nav-link:focus,
-.mobile-nav-link:focus,
-.call-button:focus,
-.mobile-call-button:focus,
-.mobile-menu-button:focus {
-    outline: 2px solid #3b82f6;
-    outline-offset: 2px;
-}
-
-/* Animation for mobile menu */
-.mobile-menu {
-    animation: slideDown 0.2s ease-out;
 }
 
 @keyframes slideDown {

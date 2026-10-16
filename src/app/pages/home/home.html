@@ -6,11 +6,11 @@
             <div class="hero-text">
                 <h1><span class="accent-text">CJC Detailing</span><br /> Premium Auto Detailing</h1>
                 <p>We provide expert automotive care that restores, protects, and enhances your vehicle with attention
-                    to
-                    detail and trusted craftsmanship.</p>
+                    to detail and trusted craftsmanship. Proudly serving Forest Hill and all of Harford County, MD.</p>
                 <div class="hero-buttons">
                     <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" class="btn btn-primary"
-                        target="_blank">Schedule Your Detail</a>
+                        target="_blank" rel="noopener">Schedule Your Detail<span class="visually-hidden"> (opens in a
+                            new tab)</span></a>
                     <a routerLink="/services" class="btn btn-secondary">View Services</a>
                 </div>
             </div>
@@ -23,13 +23,13 @@
             <div class="section-header">
                 <h2>CJC Detailing Services</h2>
                 <p>From basic maintenance to full transformations, our premium detailing services are designed to meet
-                    your specific needs.</p>
+                    your specific needs, right here in Harford County, MD.</p>
             </div>
             <div class="services-grid">
                 @for (service of services; track $index) {
-                <div class="service-card" routerLink="/services">
+                <div class="service-card">
                     <div class="service-image">
-                        <img [src]="service.image" [alt]="service.title">
+                        <img [src]="service.image" [alt]="service.alt" loading="lazy" decoding="async">
                     </div>
                     <div class="service-content">
                         <h3>{{ service.title }}</h3>
@@ -37,13 +37,15 @@
                         <ul class="service-features">
                             @for (feature of service.features; track $index) {
                             <li>
-                                <span class="check-icon">✓</span>
+                                <span class="check-icon" aria-hidden="true">✓</span>
                                 <span>{{ feature }}</span>
                             </li>
                             }
                         </ul>
+                        <!-- The link stretches over the whole card so the card stays clickable -->
                         <a routerLink="/services" class="service-link">
-                            Learn More <span class="arrow">→</span>
+                            Learn More<span class="visually-hidden"> about {{ service.title }}</span>
+                            <span class="arrow" aria-hidden="true">→</span>
                         </a>
                     </div>
                 </div>
@@ -58,14 +60,14 @@
             <div class="why-choose-content">
                 <div class="why-choose-image">
                     <img src="https://images.unsplash.com/photo-1694678505383-676d78ea3b96?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                        alt="Professional car detailing">
+                        alt="Professional car detailing" loading="lazy" decoding="async">
                 </div>
                 <div class="why-choose-text">
                     <h2>Why Choose CJC Detailing?</h2>
                     <div class="features-list">
                         @for (feature of whyChooseUs; track $index) {
                         <div class="feature-item">
-                            <div class="feature-icon">
+                            <div class="feature-icon" aria-hidden="true">
                                 <span class="check-icon">✓</span>
                             </div>
                             <div class="feature-content">
@@ -91,7 +93,7 @@
             <div class="benefits-grid">
                 @for (benefit of benefits; track $index) {
                 <div class="benefit-card">
-                    <div class="benefit-icon">{{ benefit.icon }}</div>
+                    <div class="benefit-icon" aria-hidden="true">{{ benefit.icon }}</div>
                     <h3>{{ benefit.title }}</h3>
                     <p>{{ benefit.description }}</p>
                 </div>
@@ -102,7 +104,8 @@
                     worked hard for. Whether it's your daily driver, weekend cruiser, work truck, or family
                     vehicle, regular professional detailing keeps it looking and feeling its best for years.</p>
                 <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" class="btn btn-primary"
-                    target="_blank">Book Your Detail</a>
+                    target="_blank" rel="noopener">Book Your Detail<span class="visually-hidden"> (opens in a new
+                        tab)</span></a>
             </div>
         </div>
     </section>
@@ -112,26 +115,26 @@
         <div class="container">
             <div class="section-header">
                 <h2>What Our Customers Say</h2>
-                <p>Don't just take our word for it. Here's what our satisfied customers have to say about our services.
-                </p>
+                <p>Don't just take our word for it. Here's what drivers across Harford County have to say about our
+                    services.</p>
             </div>
             <div class="testimonials-grid">
                 @for (testimonial of testimonials; track $index) {
-                <div class="testimonial-card">
-                    <div class="stars">
+                <figure class="testimonial-card">
+                    <div class="stars" role="img" aria-label="5 out of 5 stars">
                         @for (star of stars; track $index) {
-                        <span class="star">★</span>
+                        <span class="star" aria-hidden="true">★</span>
                         }
                     </div>
-                    <p class="testimonial-text">"{{ testimonial.text }}"</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">{{ testimonial.initials }}</div>
+                    <blockquote class="testimonial-text">"{{ testimonial.text }}"</blockquote>
+                    <figcaption class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">{{ testimonial.initials }}</div>
                         <div class="author-info">
-                            <h4>{{ testimonial.author }}</h4>
+                            <p class="author-name">{{ testimonial.author }}</p>
                             <p>{{ testimonial.role }}</p>
                         </div>
-                    </div>
-                </div>
+                    </figcaption>
+                </figure>
                 }
             </div>
         </div>
@@ -145,7 +148,8 @@
                 <p>Schedule your appointment today and experience the CJC Detailing difference.</p>
                 <div class="cta-buttons">
                     <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" class="btn btn-cta-primary"
-                        target="_blank">Schedule Now</a>
+                        target="_blank" rel="noopener">Schedule Now<span class="visually-hidden"> (opens in a new
+                            tab)</span></a>
                     <a routerLink="/contact" class="btn btn-cta-secondary">Contact Us</a>
                 </div>
             </div>

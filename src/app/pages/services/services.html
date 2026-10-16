@@ -9,40 +9,41 @@
                     We offer a comprehensive range of detailing services to keep your
                     vehicle looking its best. Each service is performed with
                     meticulous attention to detail by our team of experienced
-                    professionals.
+                    professionals in Forest Hill, serving all of Harford County, MD.
                 </p>
             </div>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section class="services-section">
+    <section class="services-section" aria-label="Detailing packages">
         <div class="container">
             <div class="services-grid">
                 @for (service of services; track service.id) {
                 <div class="service-item" [class.reverse]="service.reverse">
                     <div class="service-image">
-                        <img [src]="service.image" [alt]="service.title" />
+                        <img [src]="service.image" [alt]="service.alt" loading="lazy" decoding="async" />
                     </div>
                     <div class="service-content">
                         <span class="service-category">{{ service.category }}</span>
                         <h2>{{ service.title }}</h2>
                         <p class="service-description">{{ service.description }}</p>
 
-                        <div class="features-grid">
+                        <ul class="features-grid">
                             @for (feature of service.features; track feature) {
-                            <div class="feature-item">
-                                <div class="check-icon">✓</div>
+                            <li class="feature-item">
+                                <span class="check-icon" aria-hidden="true">✓</span>
                                 <span>{{ feature }}</span>
-                            </div>
+                            </li>
                             }
-                        </div>
+                        </ul>
 
                         <div class="service-footer">
                             <span class="price">{{ service.price }}</span>
-                            <button class="cta-button" (click)="onBookService(service.id)">
-                                {{ service.buttonText }}
-                            </button>
+                            <a [href]="service.bookingUrl" class="cta-button" target="_blank" rel="noopener">
+                                {{ service.buttonText }}<span class="visually-hidden">: {{ service.title }} (opens
+                                    in a new tab)</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -52,14 +53,14 @@
     </section>
 
     <!-- Other Services -->
-    <div class="otherServices-container">
+    <section class="otherServices-container" aria-labelledby="other-services-title">
         <div class="otherServices-header">
-            <h2>Other Services</h2>
+            <h2 id="other-services-title">Other Services</h2>
         </div>
         <div class="otherServices-grid">
             @for (otherService of otherServices; track otherService.title) {
-            <section class="otherService-card">
-                <h2>{{ otherService.title }}</h2>
+            <div class="otherService-card">
+                <h3>{{ otherService.title }}</h3>
 
                 @if (otherService.price) {
                 <p class="otherService-price">{{ otherService.price }}</p>
@@ -70,15 +71,16 @@
                     <li>{{ item }}</li>
                     }
                 </ul>
-            </section>
+            </div>
             }
         </div>
         <p class="click-here-p">To explore our full range of detailing services and add-ons,
-            <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" target="_blank" class="click-here-a">
-                click here
+            <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" target="_blank" rel="noopener"
+                class="click-here-a">
+                visit our online shop<span class="visually-hidden"> (opens in a new tab)</span>
             </a>
         </p>
-    </div>
+    </section>
 
 
     <!-- FAQ Section -->
@@ -110,8 +112,8 @@
             </p>
             <div class="cta-buttons">
                 <a href="https://app.urable.com/virtual-shop/ZfzQ7ZQYrM7cAKNm1VWt" class="primary-button"
-                    target="_blank">
-                    Schedule Now
+                    target="_blank" rel="noopener">
+                    Schedule Now<span class="visually-hidden"> (opens in a new tab)</span>
                 </a>
                 <a routerLink="/contact" class="secondary-button">Contact Us</a>
             </div>

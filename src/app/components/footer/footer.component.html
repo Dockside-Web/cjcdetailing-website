@@ -3,25 +3,25 @@
         <div class="footer-grid">
             <!-- Company Info -->
             <div class="footer-section">
-                <h3 class="footer-title">
+                <h2 class="footer-title">
                     <span class="brand-accent">CJC Detailing</span>
-                </h3>
+                </h2>
                 <p class="footer-description">
-                    Premium automotive detailing services with meticulous attention to
-                    detail. We treat every vehicle like it's our own.
+                    Premium automotive detailing in Forest Hill, serving all of Harford County, MD. We treat every
+                    vehicle with meticulous attention to detail, like it's our own.
                 </p>
                 <div class="social-links">
-                    <a href="https://www.facebook.com/cjc.detailing.llc" class="social-link" aria-label="Facebook"
-                        target="_blank">
+                    <a href="https://www.facebook.com/cjc.detailing.llc" class="social-link"
+                        aria-label="CJC Detailing on Facebook (opens in a new tab)" target="_blank" rel="noopener">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
+                            stroke-width="2" aria-hidden="true" focusable="false">
                             <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
                         </svg>
                     </a>
-                    <a href="https://www.instagram.com/cjc.detailing_/" class="social-link" aria-label="Instagram"
-                        target="_blank">
+                    <a href="https://www.instagram.com/cjc.detailing_/" class="social-link"
+                        aria-label="CJC Detailing on Instagram (opens in a new tab)" target="_blank" rel="noopener">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
+                            stroke-width="2" aria-hidden="true" focusable="false">
                             <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                             <path d="m16 11.37 0 0m1.5-4.87h.01" />
                             <circle cx="12" cy="12" r="3" />
@@ -31,8 +31,8 @@
             </div>
 
             <!-- Quick Links -->
-            <div class="footer-section">
-                <h3 class="footer-title">Quick Links</h3>
+            <nav class="footer-section" aria-labelledby="footer-links-title">
+                <h2 class="footer-title" id="footer-links-title">Quick Links</h2>
                 <ul class="footer-links">
                     <li>
                         <a routerLink="/" class="footer-link">Home</a>
@@ -47,51 +47,57 @@
                         <a routerLink="/contact" class="footer-link">Contact Us</a>
                     </li>
                 </ul>
-            </div>
+            </nav>
 
             <!-- Contact Info -->
             <div class="footer-section">
-                <h3 class="footer-title">Contact Info</h3>
+                <h2 class="footer-title">Contact Info</h2>
                 <ul class="contact-list">
                     <li class="contact-item">
                         <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
+                            stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                             <path
                                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                         </svg>
                         <a href="{{contactInfo.phoneHref}}" class="phoneNumber">
+                            <span class="visually-hidden">Phone: </span>
                             <span>{{contactInfo.phone}}</span>
                         </a>
                     </li>
                     <li class="contact-item">
                         <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
+                            stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                             <polyline points="22,6 12,13 2,6" />
                         </svg>
                         <a [href]="'mailto:' + contactInfo.email" class="email">
+                            <span class="visually-hidden">Email: </span>
                             <span>{{contactInfo.email}}</span>
                         </a>
                     </li>
                     <li class="contact-item">
                         <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
+                            stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                             <circle cx="12" cy="10" r="3" />
                         </svg>
-                        <a href="https://maps.app.goo.gl/JRP6fdEy2eFBca1a6" target="_blank" class="contact-text">
+                        <a href="https://maps.app.goo.gl/JRP6fdEy2eFBca1a6" target="_blank" rel="noopener"
+                            class="contact-text">
+                            <span class="visually-hidden">Address: </span>
                             <span class="address">125 Industry Ln <br />
                                 Forest Hill, MD 21050
                             </span>
+                            <span class="visually-hidden"> (opens Google Maps in a new tab)</span>
                         </a>
                     </li>
                     <li class="contact-item">
                         <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
+                            stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
                             <circle cx="12" cy="12" r="10" />
                             <polyline points="12,6 12,12 16,14" />
                         </svg>
                         <span class="hours">
+                            <span class="visually-hidden">Hours: </span>
                             Mon-Fri: 8am-5pm<br>
                             Sat: By appointment only<br>
                             Sun: Closed
@@ -104,10 +110,10 @@
         <div class="footer-bottom">
             <p>&copy; {{ currentYear }} CJC Detailing LLC. All rights reserved.</p>
             <div class="footer-legal">
-                <a routerLink="/legal/privacy-policy/" class="footer-legal-link">Privacy Policy</a>
-                <span class="footer-separator">|</span>
-                <a routerLink="/legal/terms-of-service/" class="footer-legal-link">Terms of Use</a>
-            </div>    
+                <a routerLink="/legal/privacy-policy" class="footer-legal-link">Privacy Policy</a>
+                <span class="footer-separator" aria-hidden="true">|</span>
+                <a routerLink="/legal/terms-of-service" class="footer-legal-link">Terms of Use</a>
+            </div>
         </div>
     </div>
 </footer>
