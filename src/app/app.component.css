@@ -20,7 +20,7 @@ main:focus {
 }
 
 .gift-banner {
-    background-color: var(--blue-600);
+    background-color: var(--brand-orange);
     color: #ffffff;
     text-align: center;
     padding: 10px 1rem;
@@ -31,6 +31,12 @@ main:focus {
     position: sticky;
     top: 0;
     z-index: 50;
+}
+
+/* Banner text is already bold, so the code uses the heaviest weight to stand out */
+.promo-code {
+    font-weight: 900;
+    letter-spacing: 0.05em;
 }
 
 .gift-banner-link {

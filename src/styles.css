@@ -15,6 +15,9 @@
     --blue-600: #2563eb;
     --blue-700: #1d4ed8;
 
+    /* Brand orange */
+    --brand-orange: #ff6403;
+
     /* Accent text on dark backgrounds (passes WCAG AA contrast on gray-800 and darker) */
     --accent: #60a5fa;
     /* Accent text on gray-700 surfaces, and hover state for --accent */
